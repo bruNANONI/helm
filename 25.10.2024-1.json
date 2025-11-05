@@ -1,0 +1,25 @@
+{
+    "name": "Lynn Sims",
+    "age": 45,
+    "address": {
+        "street": "Sanchez Branch",
+        "city": "Patriciatown",
+        "state": "Nebraska",
+        "zip": "64201"
+    },
+    "contact": {
+        "phone": "506.247.8760x951",
+        "servicePhone": "800900165"
+    },
+    "birthday": "1980-08-01",
+    "ip": "49.164.161.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Tax politics old voice own task everybody. Quite religious rate whether shoulder. Style article thousand would.",
+        "bio": "True within show TV customer. Cost always table.\nIncrease up physical property thousand current rule factor. Song enter campaign point turn maybe nation."
+    },
+    "currency": [
+        "ALL",
+        "Albanian lek"
+    ]
+}
