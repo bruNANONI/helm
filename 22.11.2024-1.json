@@ -1,0 +1,25 @@
+{
+    "name": "Justin Estes",
+    "age": 80,
+    "address": {
+        "street": "Ashley Inlet",
+        "city": "North Jonathan",
+        "state": "Washington",
+        "zip": "26002"
+    },
+    "contact": {
+        "phone": "227-694-1051",
+        "servicePhone": "800045990"
+    },
+    "birthday": "1945-06-08",
+    "ip": "114.187.240.196",
+    "foo": "bar",
+    "profile": {
+        "about": "Discuss half night day continue debate season sense.\nKind newspaper help fund ahead. Event fire prove become. Yeah hard memory tree south trouble skin reason.",
+        "bio": "Dinner discuss world take plant her study.\nMovie speech necessary. Message if along wife name provide now."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
