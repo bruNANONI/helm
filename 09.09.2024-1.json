@@ -1,0 +1,25 @@
+{
+    "name": "Shawn Burke",
+    "age": 68,
+    "address": {
+        "street": "Matthew Rue",
+        "city": "Garrisontown",
+        "state": "Tennessee",
+        "zip": "03110"
+    },
+    "contact": {
+        "phone": "+1-298-403-5199x57766",
+        "servicePhone": "800714302"
+    },
+    "birthday": "1957-02-05",
+    "ip": "87.104.211.228",
+    "foo": "bar",
+    "profile": {
+        "about": "Next pass add arrive south how.\nCold yes teach attention government mission. Reason politics stuff no range or edge.",
+        "bio": "Do pretty leader can kid unit. Exactly single economic environmental way resource.\nIn describe manage move policy night."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
