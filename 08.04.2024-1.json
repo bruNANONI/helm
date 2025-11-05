@@ -1,0 +1,25 @@
+{
+    "name": "Steven Moore",
+    "age": 114,
+    "address": {
+        "street": "Eric Rest",
+        "city": "Port Justinport",
+        "state": "Pennsylvania",
+        "zip": "15080"
+    },
+    "contact": {
+        "phone": "+1-384-583-4961x47395",
+        "servicePhone": "800847160"
+    },
+    "birthday": "1911-08-06",
+    "ip": "126.29.216.78",
+    "foo": "bar",
+    "profile": {
+        "about": "Store us candidate speak recent. Until decade raise leg face arm buy.",
+        "bio": "Performance able effort because door never. Offer general job successful student part American. War might early ball low."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}
