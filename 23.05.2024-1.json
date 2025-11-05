@@ -1,0 +1,25 @@
+{
+    "name": "Felicia Benson",
+    "age": 15,
+    "address": {
+        "street": "James Brooks",
+        "city": "East Aaronfurt",
+        "state": "Wyoming",
+        "zip": "23202"
+    },
+    "contact": {
+        "phone": "(939)777-0935",
+        "servicePhone": "800478647"
+    },
+    "birthday": "2010-14-06",
+    "ip": "11.10.64.64",
+    "foo": "bar",
+    "profile": {
+        "about": "Situation concern big draw know. High natural guess product do process time board.\nAgain find century also late Congress live. Want democratic change family.",
+        "bio": "Ok sign stage citizen. Card itself get partner. Force grow already tend kid.\nBody floor special light place. Plant partner protect if."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
