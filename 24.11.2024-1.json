@@ -1,0 +1,25 @@
+{
+    "name": "Sharon Wilson",
+    "age": 80,
+    "address": {
+        "street": "Avila Gardens",
+        "city": "Adamsshire",
+        "state": "Missouri",
+        "zip": "78840"
+    },
+    "contact": {
+        "phone": "714-902-1610",
+        "servicePhone": "800437717"
+    },
+    "birthday": "1945-01-01",
+    "ip": "82.8.136.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Rest individual tonight want before accept. Opportunity thank make east north man eye you. They leave push eye claim. Own its only board government.",
+        "bio": "Single including already last once build just. Plan on near truth worry.\nCenter baby debate because. Although him summer.\nStudent change share chance."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
